@@ -1,0 +1,7 @@
+# m6bj-10ac31
+dist/
+*.tsbuildinfo
+target/
+.idea/
+Thumbs.db
+# r5ah-cb67
